@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects · Ruize Liu, computer science undergraduate at The Hong Kong Polytechnic University. Research in knowledge graph retrieval and privacy-preserving text sharing.">
+  <title>Projects · Ruize Liu</title>
+  <link rel="canonical" href="https://liuruizekevin.github.io/projects/">
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <link rel="stylesheet" href="/assets/figures.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="/">Homepage</a>
+      <nav aria-label="Main navigation">
+        <a href="/">About Me</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/publications/">Publications</a>
+        <a href="/cv/">CV</a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside class="profile" aria-label="Author profile">
+      <img class="portrait" src="/assets/ruize-liu.jpg" alt="Portrait of Ruize Liu" width="174" height="174">
+      <div>
+        <p class="profile-name" id="name"><span lang="zh-Hans">刘瑞泽</span> <span>Ruize Liu</span></p>
+        <p class="position">Undergraduate Student</p>
+      </div>
+      <ul class="contacts">
+        <li><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#location"></use></svg> Hong Kong</li>
+        <li><a href="https://www.polyu.edu.hk/"><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#university"></use></svg> PolyU</a></li>
+        <li><a href="mailto:24103813d@connect.polyu.hk"><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#email"></use></svg> Email</a></li>
+        <li><a href="https://github.com/liuruizekevin"><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#code"></use></svg> GitHub</a></li>
+      </ul>
+    </aside>
+    <main id="main">
+      <h1>Projects</h1>
+      <article class="project" id="kgqa">
+        <div class="research-figure path-figure" role="img" aria-label="A selected two-hop path connects a starting entity to an answer through one intermediate entity. A gray branch indicates an alternative relation.">
+          <span class="path-edge path-edge-one"></span><span class="path-edge path-edge-two"></span><span class="path-edge path-edge-branch"></span>
+          <i class="path-node path-start"></i><i class="path-node path-middle"></i><i class="path-node path-answer"></i><i class="path-node path-other"></i>
+          <span class="path-start-label">Start</span><span class="path-answer-label">Answer</span><span class="path-caption">Two-hop path</span>
+        </div>
+        <div>
+        <h2>Training retrievers with executable graph paths</h2>
+        <p class="meta">Research assistant · The Hong Kong Polytechnic University · September 2026–present<br>Advised by <a href="https://joanding.github.io/">Dr. Yujuan Ding</a></p>
+        <p>A shortest path between two entities can miss the relation a question asks about. I study whether executable programs can provide better supervision for knowledge graph question answering.</p>
+        <p>I sample one- to three-hop paths from entities mentioned in a question, then use those paths to construct questions and executable programs. I compare this approach with SubgraphRAG under a fixed annotation budget. On WebQSP and CWQ, I evaluate both the evidence the retriever selects and the answers Llama 3.1 8B produces from it.</p>
+        </div>
+      </article>
+      <article class="project" id="veriprivtext">
+        <div class="research-figure views-figure" role="img" aria-label="One document branches into two reader views. Each view discloses a different set of text spans.">
+          <span class="view-source">Document</span><i class="view-branch"></i>
+          <div class="view-reader reader-a"><span>Role A</span><i></i><i></i></div>
+          <div class="view-reader reader-b"><span>Role B</span><i></i><i></i></div>
+        </div>
+        <div>
+        <h2>VeriPrivText</h2>
+        <p class="meta">Researcher · June 2026–present</p>
+        <p>Different readers may need different views of the same document. I built a pipeline that detects sensitive entities and uses Qwen3-8B to generate text for each reader’s role.</p>
+        <p>I tested the pipeline on CLUENER2020, CMeEE-V2 and synthetic data. When I supplied the model with gold-standard entity spans, the results pointed to missed entities as the main source of residual privacy leakage.</p>
+        </div>
+      </article>
+      <article class="project" id="graphrag">
+        <div class="research-figure retrieval-figure" role="img" aria-label="Vector, graph and hybrid retrieval pipelines each produce answers for a shared evaluation.">
+          <div class="retrieval-methods"><span>Vector</span><span>Graph</span><span>Hybrid</span></div>
+          <i class="retrieval-join"></i><span class="retrieval-grade">Evaluate</span>
+        </div>
+        <div>
+        <h2>Evaluating graph-based retrieval</h2>
+        <p class="meta">Research assistant · The Hong Kong Polytechnic University · November 2025–January 2026<br>Advised by <a href="https://joanding.github.io/">Dr. Yujuan Ding</a></p>
+        <p>I compared vector, graph and hybrid retrieval on questions that connect several entities or documents. I varied how documents were split into chunks and how evidence was retrieved, and built a React grading platform to evaluate the answers produced by each pipeline.</p>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

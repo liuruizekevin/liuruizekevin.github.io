@@ -3,123 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f8f2">
-  <meta name="description" content="Ruize Liu is a computer science undergraduate at The Hong Kong Polytechnic University working on knowledge graph retrieval and privacy-preserving text sharing.">
-  <title>Ruize Liu · Research</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="About Me · Ruize Liu, computer science undergraduate at The Hong Kong Polytechnic University. Research in knowledge graph retrieval and privacy-preserving text sharing.">
+  <title>About Me · Ruize Liu</title>
+  <link rel="canonical" href="https://liuruizekevin.github.io/">
+  <link rel="stylesheet" href="/styles.css?v=2">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="wordmark" href="#main" aria-label="Ruize Liu, home">Ruize Liu</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="/">Homepage</a>
       <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#writing">Publications</a>
-        <a href="#experience">Experience</a>
+        <a href="/" aria-current="page">About Me</a>
+        <a href="/projects/">Projects</a>
+        <a href="/publications/">Publications</a>
+        <a href="/cv/">CV</a>
       </nav>
     </div>
   </header>
-
-  <main id="main" class="shell">
-    <section class="intro" aria-labelledby="name">
-      <div class="intro-copy">
-        <h1 id="name">Ruize Liu <span lang="zh-Hans">刘瑞泽</span></h1>
-        <p class="lead">How can a language model find the evidence it needs to answer a question?</p>
-        <p class="bio">I’m a computer science undergraduate at The Hong Kong Polytechnic University. I study how to train retrievers for knowledge graph question answering. I also work on ways to share text while protecting sensitive information.</p>
-        <div class="contact">
-          <a href="https://github.com/liuruizekevin">GitHub</a>
-          <a href="mailto:24103813d@connect.polyu.hk">Email me</a>
-        </div>
+  <div class="wrap layout">
+    <aside class="profile" aria-label="Author profile">
+      <img class="portrait" src="/assets/ruize-liu.jpg" alt="Portrait of Ruize Liu" width="174" height="174">
+      <div>
+        <p class="profile-name" id="name"><span lang="zh-Hans">刘瑞泽</span> <span>Ruize Liu</span></p>
+        <p class="position">Undergraduate Student</p>
       </div>
-      <aside class="education" aria-labelledby="education">
-        <h2 id="education" class="eyebrow">Education</h2>
-        <p class="school">The Hong Kong<br> Polytechnic University</p>
-        <p>BSc (Hons) in Computer Science<br>Minor in Applied Mathematics</p>
-        <p class="education-date">Expected July 2028</p>
-        <p class="distinction">Dean’s Honor List, 2025/26<br>CGPA 3.82 / 4.3</p>
-      </aside>
-    </section>
-
-    <section id="research" class="section" aria-labelledby="research-title">
-      <header class="section-heading"><h2 id="research-title">Research</h2></header>
-      <div class="entries">
-        <article class="entry">
-          <div class="entry-meta"><p class="date">Sep 2026 – present</p><p>Research assistant<br> Advisor: Yujuan Ding</p></div>
-          <div class="entry-copy">
-            <h3>Training retrievers with executable graph paths</h3>
-            <p>A shortest path can connect a question to its answer without capturing the relation the question asks about. I construct question–program pairs from one- to three-hop paths and use them to supervise a graph retriever. I evaluate retrieval and downstream question answering on WebQSP and CWQ.</p>
-          </div>
-        </article>
-        <article class="entry">
-          <div class="entry-meta"><p class="date">Jun 2026 – present</p><p>Researcher</p></div>
-          <div class="entry-copy">
-            <h3>VeriPrivText</h3>
-            <p>Different readers may need different views of the same document. I built and evaluated a pipeline that detects sensitive entities and uses Qwen3-8B to generate role-specific text. By testing with gold-standard entity spans, I traced much of the remaining leakage to entities the detector missed.</p>
-          </div>
-        </article>
-        <article class="entry">
-          <div class="entry-meta"><p class="date">Nov 2025 – Jan 2026</p><p>Research assistant<br> Advisor: Yujuan Ding</p></div>
-          <div class="entry-copy">
-            <h3>Evaluating graph-based retrieval</h3>
-            <p>I compared vector, graph and hybrid retrieval on questions that connect several entities or documents. I also built a React grading platform to help evaluate the answers these pipelines produced.</p>
-          </div>
-        </article>
+      <ul class="contacts">
+        <li><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#location"></use></svg> Hong Kong</li>
+        <li><a href="https://www.polyu.edu.hk/"><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#university"></use></svg> PolyU</a></li>
+        <li><a href="mailto:24103813d@connect.polyu.hk"><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#email"></use></svg> Email</a></li>
+        <li><a href="https://github.com/liuruizekevin"><svg aria-hidden="true" class="icon"><use href="/assets/icons.svg#code"></use></svg> GitHub</a></li>
+      </ul>
+    </aside>
+    <main id="main">
+      <h1>About Me</h1>
+      <div class="introduction">
+        <p><strong>Hello, I’m Ruize (Kevin) Liu.</strong></p>
+        <p id="education">I’m an undergraduate in the <a href="https://www.polyu.edu.hk/comp/">Department of Computing</a> at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>. I study computer science with a minor in applied mathematics and expect to graduate in July 2028.</p>
+        <p id="research">I work with <a href="https://joanding.github.io/">Dr. Yujuan Ding</a> on knowledge graph question answering. A graph can connect two entities through several paths. I study how to train a retriever to select the path that expresses what the question actually asks, and how that choice affects the answer a language model gives. My <a href="/projects/#kgqa">current project</a> tests this with executable programs on WebQSP and CWQ.</p>
+        <p id="writing">I also work on <a href="/projects/#veriprivtext">VeriPrivText</a>, a project on sharing the same document with readers who have different permissions. My work focuses on detecting sensitive information and measuring what still gets through after the text is rewritten.</p>
+        <p id="experience">My <a href="/cv/#internships">internships</a> took me from clinical language models at AthenaEyes to LLM infrastructure at the CITIC HK AI Innovation Center. Outside research, I fence competitively and practice calligraphy.</p>
       </div>
-    </section>
-
-    <section id="writing" class="section" aria-labelledby="writing-title">
-      <header class="section-heading"><h2 id="writing-title">Publications <em>&amp; manuscripts</em></h2></header>
-      <div class="entries">
-        <article class="entry">
-          <div class="entry-meta"><p class="date">2026</p><p>Book chapter</p></div>
-          <div class="entry-copy">
-            <h3><a href="https://doi.org/10.4018/979-8-2600-1101-0.ch007">Zone-Aware Medical Robot Coordination System: Concurrent Scheduling and Resource Control</a></h3>
-            <p>Enlong Dong, Huakun Huang, Huakai Huang, <strong>Ruize Liu</strong> and Hengxian Li<br>In <cite>Advanced Concurrency, Buffering, and Web-Sync in Sensor Platforms</cite>, IGI Global Scientific Publishing.</p>
-          </div>
-        </article>
-        <article class="entry">
-          <div class="entry-meta"><p class="date">Nov 2026</p><p>Manuscript under review</p></div>
-          <div class="entry-copy">
-            <h3>VeriPrivText: Auditable Role-Aware Generative Privacy Views for Collaborative Text Sharing</h3>
-            <p>J. Qiu, S. Zhu, <strong>R. Liu</strong>, X. Luo and Z. Qin</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="section" aria-labelledby="experience-title">
-      <header class="section-heading"><h2 id="experience-title">Experience</h2></header>
-      <div class="entries">
-        <article class="entry">
-          <div class="entry-meta"><p class="date">Jun – Aug 2026</p><p>Hong Kong</p></div>
-          <div class="entry-copy">
-            <h3>CITIC HK AI Innovation Center</h3>
-            <p class="role">Summer intern</p>
-            <p>I developed backend services for a cross-border LLM API platform and an AI gateway that supports tool use and audit logging.</p>
-          </div>
-        </article>
-        <article class="entry">
-          <div class="entry-meta"><p class="date">May – Jun 2025</p><p>Changsha</p></div>
-          <div class="entry-copy">
-            <h3>AthenaEyes, Institute of Artificial Intelligence</h3>
-            <p class="role">Algorithm intern</p>
-            <p>I worked on clinical language models for ICD-10 coding and diagnostic reasoning. I built D-Doctor, a medical AI agent, using Dify and retrieval-augmented generation.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-    <section class="section" aria-labelledby="beyond-title">
-      <header class="section-heading"><h2 id="beyond-title">Beyond research</h2></header>
-      <div class="entry-copy beyond">
-        <p>In the 2026 Mathematical Contest in Modeling, our team earned an Honorable Mention for a model relating Los Angeles Lakers players’ performance to their salaries.</p>
-        <p>Outside computing, I fence competitively and hold China’s national first-level athlete qualification in fencing. I also play chess and practice calligraphy.</p>
-      </div>
-    </section>
-  </main>
-  <footer class="shell footer">
-    <p>Ruize Liu <span lang="zh-Hans">刘瑞泽</span></p>
-    <a href="#main">Back to top</a>
-  </footer>
+      <section aria-labelledby="research-interests">
+        <h2 id="research-interests">Research interests</h2>
+        <ul class="interests">
+          <li>Knowledge graph question answering and multi-hop retrieval</li>
+          <li>Evidence selection and evaluation for retrieval-augmented generation</li>
+          <li>Role-aware text sharing and privacy in language models</li>
+        </ul>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
